@@ -4,8 +4,8 @@
 1) Show my preservation / item doubling chances
 2) ~~Offline Combat (its on the Roadmap)~~
 3) ~~Rework the Fishing Potion~~
-4) Add the Max Cape to the Skilling Minibar
-5) Don't allow items to be buried/opened if locked
+4) ~~Add the Max Cape to the Skilling Minibar~~
+5) ~~Don't allow items to be buried/opened if locked~~
 6) Bank Placeholders
 7) GP Value for each Bank Tab
 8) Update item log to not be shit (its on the Roadmap)
@@ -13,7 +13,8 @@
 10) Confirmation for destroying Farming plots
 11) Mobile combat UI update/overhaul
 12) Make all potions work offline
-13) Better potion UI & usage system
+13) ~~Better potion UI & usage system~~
+14) A custom Soundtrack (One day) 
 ## OTHER SUGGESTIONS THAT MAY NOT BE ADDED (Plus reasons)
 ### 1) Multiplayer Elements (PvP, Raids, Guilds, Ingame Chat, Player Trading)
 
@@ -73,3 +74,7 @@ If this were to every make its way into the game (it won't), then Mining would s
 Any suggestions that are made based on self-imposed restrictions (Like HCCO and the likes) won't necessarily be added to the game, nor considered by me.
 
 I do not balance the game around self-imposed restrictions. If something is too difficult, or not available on your custom gamemode then that is a restriction you will need to deal with.
+
+### 10) Add an Auto-Sell feature
+
+Auto-sell in any shape or form most likely won't be added to the game. Bank management is an important part of the game, so Auto-selling would devalue bank slots and cause the price to increase dramatically. 
