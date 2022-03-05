@@ -1,4 +1,4 @@
-# How to Create a Save Link
+# Instructions
 1. From the Character Selection screen, press the "Settings" button on the right side of the save that is having issues.
 
 ![image](https://user-images.githubusercontent.com/58208131/156867238-41972955-492e-4bad-beef-1824f7f839d8.png)
